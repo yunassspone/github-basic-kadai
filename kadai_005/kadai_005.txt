@@ -1,0 +1,10 @@
+> cd C:\Users\yunat\OneDrive\デスクトップ\git_challenge
+> git init
+> echo "Hello, world!" >> .\hello_world.txt   
+> git add .\hello_world.txt
+> git commit -m "1回目のコミット"
+> echo "こんにちは、世界！" >> .\hello_world.txt
+> git commit -m "2回目のコミット"
+> git add .\hello_world.txt
+> git commit -m "2回目のコミット"
+> git log -- .\hello_world.txt
